@@ -1,0 +1,25 @@
+{
+  "name": "n8n-railway-deployment",
+  "version": "1.0.0", 
+  "description": "n8n workflow automation deployed on Railway",
+  "main": "index.js",
+  "scripts": {
+    "start": "n8n start",
+    "postinstall": "echo 'n8n installation complete'"
+  },
+  "dependencies": {
+    "n8n": "^1.63.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "keywords": [
+    "n8n",
+    "workflow",
+    "automation",
+    "railway"
+  ],
+  "author": "EJADTECH",
+  "license": "MIT"
+}
