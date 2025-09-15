@@ -6,10 +6,11 @@ console.log('Starting n8n on Railway...');
 const { exec } = require('child_process');
 
 // Set default environment variables if not set
-process.env.N8N_HOST = process.env.N8N_HOST || '0.0.0.0';
-process.env.N8N_PORT = process.env.PORT || process.env.N8N_PORT || '5678';
-process.env.N8N_PROTOCOL = process.env.N8N_PROTOCOL || 'http';
+process.env.N8N_HOST = '0.0.0.0';
+process.env.N8N_PORT = process.env.PORT || '5678';
+process.env.N8N_PROTOCOL = process.env.N8N_PROTOCOL || 'https';
 process.env.WEBHOOK_URL = process.env.WEBHOOK_URL || `${process.env.N8N_PROTOCOL}://${process.env.RAILWAY_PUBLIC_DOMAIN || 'localhost:' + process.env.N8N_PORT}`;
+process.env.N8N_LISTEN_ADDRESS = '0.0.0.0';
 
 console.log(`n8n will be available at: ${process.env.WEBHOOK_URL}`);
 console.log(`Host: ${process.env.N8N_HOST}`);

@@ -4,7 +4,7 @@
   "description": "n8n workflow automation deployed on Railway",
   "main": "index.js",
   "scripts": {
-    "start": "n8n start",
+    "start": "N8N_HOST=0.0.0.0 N8N_LISTEN_ADDRESS=0.0.0.0 n8n start",
     "postinstall": "echo 'n8n installation complete'"
   },
   "dependencies": {
