@@ -7,8 +7,6 @@ builder = "NIXPACKS"
 # Start command
 [deploy]
 startCommand = "npm start"
-healthcheckPath = "/"
-healthcheckTimeout = 100
 restartPolicyType = "ON_FAILURE"
 
 # Environment variables that Railway should set
