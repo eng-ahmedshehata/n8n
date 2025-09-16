@@ -12,7 +12,7 @@ restartPolicyType = "ON_FAILURE"
 # Environment variables that Railway should set
 [variables]
 N8N_HOST = "n8n-production-b2c4.up.railway.app"
-N8N_LISTEN_ADDRESS = "0.0.0.0"
+N8N_LISTEN_ADDRESS = "n8n-production-b2c4.up.railway.app"
 N8N_PROTOCOL = "https"
 WEBHOOK_URL = "https://n8n-production-b2c4.up.railway.app"
 N8N_ENCRYPTION_KEY = "{{ generateSecret(32) }}"
